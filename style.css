@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.top-menu {
+    width: 100%;
+    background: #d1d1d1;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.box {
+    background: #bdbdbd;
+    width: 28%;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+#ultima{
+    background: #bdbdbd;
+    width: 10%;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.center-area {
+    background: #3f5672;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-img {
+    width: 45vh;
+    border-radius: 50%;
+}
+
+.obs {
+    color: white;
+    margin-top: 15px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #2f4256;
+    gap: 15px;
+}
+
+.card {
+    background: #bdbdbd;
+    padding: 40px 20px;
+    text-align: center;
+    border-right: 8px;
+    color: #333;
+}
+
+.small {
+    flex: 1;
+}
+
+#bull{
+    flex: 2;
+    padding: 200px 115px;
+     text-align: center;
+    border-radius: 8px;
+    color: #333;
+    background: #bdbdbd;
+
+}
+
+.row2 {
+    background: #2f4256;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.banner {
+    flex: 2;
+    background: #bdbdbd;
+    padding: 220px 85px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.mini-cards {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.mini {
+    background: #bdbdbd;
+    padding: 35px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.wrap-section {
+    background: #3f5672;
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.square {
+    width: 140px;
+    height: 140px;
+    background: #bdbdbd;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.wrap-obs {
+    text-align: center;
+    color: white;
+    background: #3f5672;
+    padding-bottom: 25px;
+}
+
+.footer {
+    background: #2f4256;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 20px;
+    gap: 20px;
+}
+
+.footer-col {
+    text-align: center;
+}
+
+.footer-btn {
+    padding: 10px 20px;
+    background: white;
+    border-radius: 8px;
+    border: none;
+}
+
+copyright {
+    background: #1d2a38;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
